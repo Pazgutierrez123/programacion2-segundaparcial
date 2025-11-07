@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable unnamed
+id btnClientForm
+id btnEnviar
+id btnFoto1
+id btnFoto2
+id btnFoto3
+id btnMultiUpload
+id btnPickFiles
+id btnUploadZip
+id etCi
+id etCiMulti
+id etDireccion
+id etNombre
+id etTelefono
+id imgHeader
+layout activity_client_form
+layout activity_main
+layout activity_multi_upload
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+string base_url
+style Theme.ClienteUploader
+xml file_paths

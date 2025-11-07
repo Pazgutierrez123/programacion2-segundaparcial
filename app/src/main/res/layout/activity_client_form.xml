@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1565C0">   <!-- Azul brillante -->
+
+
+
+        <ImageView
+            android:id="@+id/imgHeader"
+            android:layout_width="354dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="20dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Logo de la app"
+            android:scaleType="centerCrop"
+            android:src="@drawable/unnamed" />
+
+        <EditText
+            android:id="@+id/etCi"
+            android:hint="CI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/etNombre"
+            android:hint="Nombre completo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/etDireccion"
+            android:hint="Dirección"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/etTelefono"
+            android:hint="Teléfono"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnFoto1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tomar foto 1"
+            android:background="#FFFFFF"
+            android:textColor="#000000" />
+
+
+        <Button
+            android:id="@+id/btnFoto2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tomar foto 2"
+            android:background="#FFFFFF"
+            android:textColor="#000000" />
+
+
+        <Button
+            android:id="@+id/btnFoto3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tomar foto 3"
+            android:background="#FFFFFF"
+            android:textColor="#000000" />
+
+
+        <Button
+            android:id="@+id/btnEnviar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enviar"
+            android:background="#FFFFFF"
+            android:textColor="#000000" />
+
+    </LinearLayout>
+</ScrollView>

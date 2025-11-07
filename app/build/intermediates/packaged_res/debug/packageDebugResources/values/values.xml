@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClienteUploader</string>
+    <string name="base_url">https://webhook.site/4314de42-5ea5-4c29-b2be-87dd65d8587f/</string>
+    <style name="Theme.ClienteUploader" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+    </style>
+</resources>

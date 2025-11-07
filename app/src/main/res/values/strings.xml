@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ClienteUploader</string>
+    <string name="base_url">https://webhook.site/4314de42-5ea5-4c29-b2be-87dd65d8587f/</string>
+</resources>

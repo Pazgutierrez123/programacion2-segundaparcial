@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.uninorte.segparcial.app-mergeDebugResources-37:/layout/activity_client_form.xml",
+        "source": "com.uninorte.segparcial.app-main-40:/layout/activity_client_form.xml"
+    },
+    {
+        "merged": "com.uninorte.segparcial.app-mergeDebugResources-37:/layout/activity_main.xml",
+        "source": "com.uninorte.segparcial.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.uninorte.segparcial.app-mergeDebugResources-37:/layout/activity_multi_upload.xml",
+        "source": "com.uninorte.segparcial.app-main-40:/layout/activity_multi_upload.xml"
+    }
+]
